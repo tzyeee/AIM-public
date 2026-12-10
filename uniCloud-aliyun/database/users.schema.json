@@ -1,0 +1,21 @@
+{
+  "bsonType": "object",
+  "description": "账号表",
+  "required": ["username", "passwordHash", "salt"],
+  "permission": { "read": false, "create": false, "update": false, "delete": false, "count": false },
+  "properties": {
+    "_id": { "description": "用户ID" },
+    "username": { "bsonType": "string", "title": "用户名", "description": "3-20 位字母数字下划线，唯一" },
+    "passwordHash": { "bsonType": "string", "title": "密码哈希", "description": "sha256(password + salt)" },
+    "salt": { "bsonType": "string", "title": "密码盐" },
+    "nickname": { "bsonType": "string", "title": "昵称" },
+    "role": { "bsonType": "string", "title": "角色", "enum": ["user", "admin"] },
+    "boundDeviceMac": { "bsonType": "string", "title": "绑定的手环固件MAC（0x22）" },
+    "activeProfileId": { "bsonType": "string", "title": "当前激活的佩戴者档案ID" },
+    "bindingLeaseId": { "bsonType": "string", "description": "云端绑定操作互斥标识，由 deviceBind 管理" },
+    "bindingLeaseUntil": { "bsonType": "long", "description": "绑定操作租约过期毫秒时间戳" },
+    "createdAt": { "bsonType": "timestamp", "title": "创建时间" },
+    "lastLoginAt": { "bsonType": "timestamp", "title": "最近登录时间" },
+    "deletedAt": { "bsonType": "timestamp", "title": "注销时间（软删除）" }
+  }
+}

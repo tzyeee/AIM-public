@@ -1,0 +1,23 @@
+{
+  "bsonType": "object",
+  "description": "客户端错误日志",
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": { "description": "ID" },
+    "userId": { "bsonType": "string" },
+    "deviceMac": { "bsonType": "string" },
+    "tag": { "bsonType": "string" },
+    "message": { "bsonType": "string" },
+    "stack": { "bsonType": "string" },
+    "extra": { "bsonType": "object" },
+    "ts": { "bsonType": "long" },
+    "dateKey": { "bsonType": "string" },
+    "createdAt": { "bsonType": "long" }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "bsonType": "object",
+  "description": "登录会话表（一个账号可多设备同时登录）",
+  "required": [
+    "userId",
+    "token",
+    "expireAt"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "会话ID"
+    },
+    "userId": {
+      "bsonType": "string",
+      "title": "账号ID"
+    },
+    "token": {
+      "bsonType": "string",
+      "title": "登录令牌，唯一"
+    },
+    "deviceModel": {
+      "bsonType": "string",
+      "title": "设备型号"
+    },
+    "platform": {
+      "bsonType": "string",
+      "title": "平台 ios/android"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "title": "登录时间"
+    },
+    "lastActiveAt": {
+      "bsonType": "timestamp",
+      "title": "最近活跃时间"
+    },
+    "expireAt": {
+      "bsonType": "timestamp",
+      "title": "过期时间"
+    },
+    "revoked": {
+      "bsonType": "bool",
+      "title": "是否已撤销"
+    },
+    "verifiedAccountIds": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "string"
+      },
+      "description": "密码登录时服务端核验过的同用户名同凭据账号ID，客户端不能写入"
+    }
+  }
+}

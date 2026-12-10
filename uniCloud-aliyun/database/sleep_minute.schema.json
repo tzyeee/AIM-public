@@ -1,0 +1,115 @@
+{
+  "bsonType": "object",
+  "description": "睡眠分钟级数据",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "sessionId",
+    "ts"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "系统自动生成"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string"
+    },
+    "profileId": {
+      "bsonType": "string"
+    },
+    "sessionId": {
+      "bsonType": "string"
+    },
+    "ts": {
+      "bsonType": "long",
+      "minimum": 0
+    },
+    "tsDateKey": {
+      "bsonType": "string"
+    },
+    "sessionDateKey": {
+      "bsonType": "string"
+    },
+    "hour": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 23
+    },
+    "minute": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 59
+    },
+    "quality": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 255
+    },
+    "stage": {
+      "bsonType": "string",
+      "enum": [
+        "deep",
+        "light",
+        "rem",
+        "awake",
+        "unknown"
+      ]
+    },
+    "activity": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "stageSource": {
+      "bsonType": "string",
+      "enum": [
+        "history",
+        "detail",
+        "interpolated"
+      ]
+    },
+    "isInterpolated": {
+      "bsonType": "bool",
+      "defaultValue": false
+    },
+    "parseWarning": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    },
+    "mergeRevision": {
+      "bsonType": "int",
+      "description": "并发睡眠合并的条件更新版本，防止旧快照覆盖新数据"
+    }
+  }
+}

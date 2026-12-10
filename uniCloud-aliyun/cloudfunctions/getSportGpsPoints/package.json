@@ -1,0 +1,9 @@
+{
+  "name": "getSportGpsPoints",
+  "dependencies": {
+    "aim-account-auth": "file:../common/aim-account-auth"
+  },
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

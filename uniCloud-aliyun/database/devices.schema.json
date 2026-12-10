@@ -1,0 +1,80 @@
+{
+  "bsonType": "object",
+  "description": "手环绑定表 devices（账号与手环1:1；同账号允许多部手机登录）",
+  "required": [
+    "firmwareMac",
+    "userId"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "title": "手环固件MAC（0x22），唯一"
+    },
+    "userId": {
+      "bsonType": "string",
+      "title": "归属账号ID"
+    },
+    "displayName": {
+      "bsonType": "string",
+      "title": "手环显示名"
+    },
+    "activeProfileId": {
+      "bsonType": "string",
+      "title": "当前佩戴者档案ID"
+    },
+    "firmwareVersion": {
+      "bsonType": "string",
+      "title": "固件版本（0x27）"
+    },
+    "firmwareBuildDate": {
+      "bsonType": "string",
+      "title": "固件日期"
+    },
+    "batteryLevel": {
+      "bsonType": "int",
+      "title": "电量百分比（0x13）"
+    },
+    "chargingState": {
+      "bsonType": "int",
+      "title": "充电状态"
+    },
+    "voltageMv": {
+      "bsonType": "int",
+      "title": "电压毫伏"
+    },
+    "lastConnectedAt": {
+      "bsonType": "timestamp",
+      "title": "最近连接时间"
+    },
+    "lastConnectedBy": {
+      "bsonType": "string",
+      "title": "最近一次连接的手机型号"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "title": "绑定时间"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp",
+      "title": "更新时间"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "bsonType": "object",
+  "description": "0x54 详细心率原始包",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "ts"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "mergeRevision": {
+      "bsonType": "int",
+      "description": "并发合并版本；由条件更新递增，旧记录首次更新时自动补齐"
+    },
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string",
+      "description": "账号 ID"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "description": "手环真实 MAC，统一为大写冒号格式"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "description": "个人档案 ID"
+    },
+    "dataId": {
+      "bsonType": "int",
+      "description": "0x54 原始包编号"
+    },
+    "ts": {
+      "bsonType": "long",
+      "description": "设备包起点的 Unix 毫秒时间戳；存储时不额外加 8 小时"
+    },
+    "dateKey": {
+      "bsonType": "string",
+      "description": "依据 ts 按北京时间生成的 YYYY-MM-DD 日期"
+    },
+    "arrayDynamicHR": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      },
+      "description": "原始心率采样槽；保留零值位置，不压缩时间间隔"
+    },
+    "sampleCount": {
+      "bsonType": "int",
+      "description": "有效心率点数量，零值不计入"
+    },
+    "intervalSec": {
+      "bsonType": "int",
+      "description": "相邻采样槽间隔，当前 0x54 协议为 5 秒"
+    },
+    "source": {
+      "bsonType": "string",
+      "description": "数据来源，当前为 0x54"
+    },
+    "createdAt": {
+      "bsonType": "long",
+      "description": "首次写入云数据库的时间，Unix 毫秒"
+    },
+    "updatedAt": {
+      "bsonType": "long",
+      "description": "最近更新云记录的时间，Unix 毫秒"
+    },
+    "deviceTimeHex": {
+      "bsonType": "string",
+      "description": "设备返回的六字节 BCD 时间，以空格分隔的十六进制保存"
+    },
+    "decoderVersion": {
+      "bsonType": "string",
+      "description": "解析器版本，用于核对时间与协议解析逻辑"
+    },
+    "receivedAt": {
+      "bsonType": "long",
+      "description": "小程序收到设备原始包的时间，Unix 毫秒，与设备测量时间分开保存"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

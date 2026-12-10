@@ -1,0 +1,137 @@
+{
+    "name" : "AIM",
+    "uniCloud" : {
+        "aliyun" : {}
+    },
+    "permission" : {
+        "bluetooth" : {
+            "desc" : "用于连接蓝牙手环获取健康数据"
+        }
+    },
+    "appid" : "YOUR_UNI_APPID",
+    "description" : "",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "modules" : {
+            "Bluetooth" : {},
+            "Speech" : {}
+        },
+        "distribute" : {
+            "android" : {
+                "minSdkVersion" : 23,
+                "targetSdkVersion" : 33,
+                "abiFilters" : [ "armeabi-v7a", "arm64-v8a" ],
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_ADMIN\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_SCAN\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_CONNECT\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_ADVERTISE\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_BACKGROUND_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.FOREGROUND_SERVICE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>"
+                ]
+            },
+            "ios" : {
+                "UIBackgroundModes" : [ "bluetooth-central", "bluetooth-peripheral", "location", "audio" ],
+                "privacyDescription" : {
+                    "NSBluetoothAlwaysUsageDescription" : "需要蓝牙连接手环设备",
+                    "NSBluetoothPeripheralUsageDescription" : "需要蓝牙连接手环设备",
+                    "NSLocationWhenInUseUsageDescription" : "位置信息将用于运动轨迹记录",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription" : "位置信息将用于运动轨迹记录",
+                    "NSLocationAlwaysUsageDescription" : "位置信息将用于运动轨迹记录",
+                    "NSMicrophoneUsageDescription" : "用于语音播报与指导",
+                    "NSSpeechRecognitionUsageDescription" : "用于语音播报与指导"
+                },
+                "idfa" : false,
+                "dSYMs" : false
+            },
+            "sdkConfigs" : {}
+        }
+    },
+    "quickapp" : {},
+    "mp-weixin" : {
+        "appid" : "YOUR_WEIXIN_APPID",
+        "requiredPrivateInfos" : [ "getLocation", "startLocationUpdate", "onLocationChange" ],
+        "permission" : {
+            "scope.userLocation" : {
+                "desc" : "用于搜索并连接附近的蓝牙手环设备"
+            }
+        },
+        "requiredBackgroundModes" : [ "bluetooth", "audio" ],
+        "setting" : {
+            "urlCheck" : false,
+            "minified" : false,
+            "postcss" : true,
+            "es6" : true
+        },
+        "usingComponents" : true,
+        "unipush" : {
+            "enable" : false
+        },
+        "secureNetwork" : {
+            "enable" : false
+        }
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true,
+        "scopedSlotsCompiler" : "augmented",
+        "setting" : {
+            "urlCheck" : false,
+            "postcss" : true,
+            "minified" : true
+        }
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "h5" : {
+        "template" : "template.h5.html",
+        "router" : {
+            "mode" : "hash",
+            "base" : "/admin/"
+        }
+    },
+    "vueVersion" : "3",
+    "networkTimeout" : {
+        "uploadFile" : 60000
+    }
+}

@@ -1,0 +1,83 @@
+{
+  "bsonType": "object",
+  "description": "HRV 历史（0x56）",
+  "required": [
+    "userId",
+    "deviceMac",
+    "ts"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "deviceMac": {
+      "bsonType": "string"
+    },
+    "dataId1": {
+      "bsonType": "int"
+    },
+    "dataId2": {
+      "bsonType": "int"
+    },
+    "packetSeq": {
+      "bsonType": "int"
+    },
+    "ts": {
+      "bsonType": "long"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "hrv": {
+      "bsonType": "int"
+    },
+    "heartRate": {
+      "bsonType": "int"
+    },
+    "stress": {
+      "bsonType": "int"
+    },
+    "fatigue": {
+      "bsonType": "int"
+    },
+    "bpSystolic": {
+      "bsonType": "int"
+    },
+    "bpDiastolic": {
+      "bsonType": "int"
+    },
+    "vascularAging": {
+      "bsonType": [
+        "int",
+        "null"
+      ]
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "timestamp"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "description": "规范化手环 MAC，旧 deviceMac 作为兼容字段保留"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "description": "佩戴者档案 ID，由服务端核对归属"
+    }
+  }
+}

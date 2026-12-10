@@ -1,0 +1,7 @@
+{
+  "name": "init-admin",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

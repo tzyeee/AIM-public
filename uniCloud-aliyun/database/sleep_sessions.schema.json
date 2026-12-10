@@ -1,0 +1,127 @@
+{
+  "bsonType": "object",
+  "description": "睡眠会话汇总",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "sessionId",
+    "startTs"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "系统自动生成"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string"
+    },
+    "profileId": {
+      "bsonType": "string"
+    },
+    "sessionId": {
+      "bsonType": "string"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "startTs": {
+      "bsonType": "long"
+    },
+    "endTs": {
+      "bsonType": "long"
+    },
+    "totalMin": {
+      "bsonType": "int"
+    },
+    "sleepMin": {
+      "bsonType": "int"
+    },
+    "deepMin": {
+      "bsonType": "int"
+    },
+    "lightMin": {
+      "bsonType": "int"
+    },
+    "remMin": {
+      "bsonType": "int"
+    },
+    "awakeMin": {
+      "bsonType": "int"
+    },
+    "unknownMin": {
+      "bsonType": "int"
+    },
+    "fallAsleepMin": {
+      "bsonType": "int"
+    },
+    "napCount": {
+      "bsonType": "int"
+    },
+    "isNap": {
+      "bsonType": "int"
+    },
+    "efficiency": {
+      "bsonType": "int"
+    },
+    "sources": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "string"
+      }
+    },
+    "arraySleepQuality": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "arrayStageSource": {
+      "bsonType": "array",
+      "description": "与分期数组逐分钟对应：history为0x53，detail为缺失0x53时的0x6B补充分期，unknown为缺失",
+      "items": {
+        "bsonType": "string",
+        "enum": [
+          "history",
+          "detail",
+          "unknown"
+        ]
+      }
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    },
+    "evidenceVersion": {
+      "bsonType": "int",
+      "description": "并发睡眠合并的条件更新版本，防止旧快照覆盖新数据"
+    }
+  }
+}

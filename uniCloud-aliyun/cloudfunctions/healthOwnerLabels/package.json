@@ -1,0 +1,7 @@
+{
+  "name": "healthOwnerLabels",
+  "dependencies": {
+    "aim-owner-labels": "file:../common/aim-owner-labels",
+    "aim-account-auth": "file:../common/aim-account-auth"
+  }
+}

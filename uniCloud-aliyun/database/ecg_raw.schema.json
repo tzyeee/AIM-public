@@ -1,0 +1,79 @@
+{
+  "bsonType": "object",
+  "description": "ECG 原始数据",
+  "required": [
+    "userId",
+    "ts",
+    "sessionId",
+    "sequence"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string",
+      "title": "用户ID"
+    },
+    "deviceMac": {
+      "bsonType": "string",
+      "title": "设备MAC"
+    },
+    "sessionId": {
+      "bsonType": "string",
+      "title": "ECG会话ID"
+    },
+    "ts": {
+      "bsonType": "long",
+      "title": "时间戳(ms)"
+    },
+    "dateKey": {
+      "bsonType": "string",
+      "title": "日期 YYYY-MM-DD"
+    },
+    "hour": {
+      "bsonType": "int",
+      "title": "小时"
+    },
+    "minute": {
+      "bsonType": "int",
+      "title": "分钟"
+    },
+    "second": {
+      "bsonType": "int",
+      "title": "秒"
+    },
+    "sequence": {
+      "bsonType": "int",
+      "title": "流水号 AA"
+    },
+    "samples": {
+      "bsonType": "array",
+      "arrayType": "int",
+      "title": "ECG 采样(24bit有符号)"
+    },
+    "sampleCount": {
+      "bsonType": "int",
+      "title": "采样点数"
+    },
+    "source": {
+      "bsonType": "string",
+      "title": "来源 0x07"
+    },
+    "createdAt": {
+      "bsonType": "long",
+      "title": "创建时间"
+    },
+    "updatedAt": {
+      "bsonType": "long",
+      "title": "更新时间"
+    }
+  }
+}

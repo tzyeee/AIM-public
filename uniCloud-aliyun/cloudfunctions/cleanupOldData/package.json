@@ -1,0 +1,12 @@
+{
+  "name": "cleanupOldData",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  },
+  "cloudfunction-config": {
+    "concurrency": 1,
+    "memorySize": 256,
+    "timeout": 60
+  }
+}

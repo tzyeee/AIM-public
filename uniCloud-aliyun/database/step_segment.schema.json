@@ -1,0 +1,91 @@
+{
+  "bsonType": "object",
+  "description": "0x52 详细步数段",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "startTs"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string"
+    },
+    "profileId": {
+      "bsonType": "string"
+    },
+    "startTs": {
+      "bsonType": "long"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "dataId1": {
+      "bsonType": "int"
+    },
+    "dataId2": {
+      "bsonType": "int"
+    },
+    "block_total_steps": {
+      "bsonType": "int"
+    },
+    "block_calories_kcal": {
+      "bsonType": "double"
+    },
+    "block_distance_km": {
+      "bsonType": "double"
+    },
+    "arraySteps": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "deviceTimeHex": {
+      "bsonType": "string",
+      "description": "0x52 原始 BCD 年月日时分秒，与 startTs 按 UTC+8 校对"
+    },
+    "decoderVersion": {
+      "bsonType": "string"
+    },
+    "receivedAt": {
+      "bsonType": "long",
+      "description": "云端收到原始步数段的时间，不替代测量时间"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

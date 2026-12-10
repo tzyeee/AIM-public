@@ -1,0 +1,129 @@
+{
+  "bsonType": "object",
+  "description": "心率分钟聚合",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "ts"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string"
+    },
+    "profileId": {
+      "bsonType": "string"
+    },
+    "ts": {
+      "bsonType": "long"
+    },
+    "rawTs": {
+      "bsonType": "long"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "hour": {
+      "bsonType": "int"
+    },
+    "minute": {
+      "bsonType": "int"
+    },
+    "startSecond": {
+      "bsonType": "int"
+    },
+    "samples": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": [
+          "int",
+          "null"
+        ]
+      }
+    },
+    "offsets": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "sources": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "validFlags": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "sampleCount": {
+      "bsonType": "int"
+    },
+    "hrAvg": {
+      "bsonType": "int"
+    },
+    "hrMax": {
+      "bsonType": "int"
+    },
+    "hrMin": {
+      "bsonType": "int"
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "mergeRevision": {
+      "bsonType": "int",
+      "description": "并发合并版本；由条件更新递增，旧记录首次更新时自动补齐"
+    },
+    "decoderVersions": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "string"
+      }
+    },
+    "backfilled": {
+      "bsonType": "bool"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

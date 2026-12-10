@@ -1,0 +1,89 @@
+{
+  "bsonType": "object",
+  "description": "分钟级步数记录",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "ts",
+    "dateKey"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "title": "手环物理MAC"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "title": "佩戴者档案ID"
+    },
+    "ts": {
+      "bsonType": "long",
+      "minimum": 0
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "hour": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 23
+    },
+    "minute": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 59
+    },
+    "steps": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "firstStepTs": {
+      "bsonType": "long",
+      "minimum": 0,
+      "description": "本分钟首次观测到正步数增量的时间，用于醒后短时心率截止；并非固件确认的实际起床时间"
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "exportTime": {
+      "bsonType": "long",
+      "minimum": 0
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

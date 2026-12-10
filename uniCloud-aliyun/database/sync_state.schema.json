@@ -1,0 +1,79 @@
+{
+  "bsonType": "object",
+  "description": "同步游标状态表（sportHistorySync / hrvSync / spo2Sync 等共用）",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "source"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string",
+      "title": "账号ID"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "title": "手环物理MAC"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "title": "佩戴者档案ID"
+    },
+    "source": {
+      "bsonType": "string",
+      "title": "同步来源",
+      "description": "0x5C 运动历史 / 0x56 HRV / 0x66 自动血氧 / 0x67 手动血氧 / 0x62 体温 / 0x63 PPI"
+    },
+    "lastTs": {
+      "bsonType": "long",
+      "title": "最后同步记录时间戳",
+      "minimum": 0
+    },
+    "cursor": {
+      "bsonType": "string",
+      "title": "游标 JSON 字符串",
+      "description": "如 {\"id1\":0,\"id2\":0,\"recordTs\":0}"
+    },
+    "syncStatus": {
+      "bsonType": "string",
+      "title": "同步状态",
+      "enum": [
+        "running",
+        "done",
+        "idle"
+      ]
+    },
+    "lastSyncAt": {
+      "bsonType": "timestamp",
+      "title": "最后同步时间"
+    },
+    "totalSynced": {
+      "bsonType": "int",
+      "title": "累计同步条数",
+      "minimum": 0
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "title": "创建时间"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp",
+      "title": "更新时间"
+    },
+    "mergeRevision": {
+      "bsonType": "int",
+      "description": "同步游标条件更新版本，防止多手机并发回退"
+    }
+  }
+}

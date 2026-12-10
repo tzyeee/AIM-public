@@ -1,0 +1,92 @@
+{
+  "bsonType": "object",
+  "description": "血氧历史（0x66 自动 / 0x67 设备手动 / 0x28 APP手动 / 0x09 实时兜底）",
+  "required": [
+    "userId",
+    "deviceMac",
+    "ts",
+    "source"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "deviceMac": {
+      "bsonType": "string"
+    },
+    "ts": {
+      "bsonType": "long"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "hour": {
+      "bsonType": "int"
+    },
+    "minute": {
+      "bsonType": "int"
+    },
+    "second": {
+      "bsonType": "int"
+    },
+    "spo2": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "readDataNo": {
+      "bsonType": "int"
+    },
+    "mode": {
+      "bsonType": "int"
+    },
+    "durationSec": {
+      "bsonType": "int"
+    },
+    "measureType": {
+      "bsonType": "string"
+    },
+    "exportTime": {
+      "bsonType": [
+        "string",
+        "long"
+      ]
+    },
+    "rawHex": {
+      "bsonType": "string"
+    },
+    "isValid": {
+      "bsonType": "bool"
+    },
+    "invalidReason": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "timestamp"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "description": "规范化手环 MAC，旧 deviceMac 作为兼容字段保留"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "description": "佩戴者档案 ID，由服务端核对归属"
+    }
+  }
+}

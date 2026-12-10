@@ -1,0 +1,10 @@
+{
+  "name": "fillHrMinuteFrom09",
+  "dependencies": {
+    "aim-owner-labels": "file:../common/aim-owner-labels",
+    "aim-account-auth": "file:../common/aim-account-auth"
+  },
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

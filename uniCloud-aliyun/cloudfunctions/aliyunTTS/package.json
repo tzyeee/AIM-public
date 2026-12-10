@@ -1,0 +1,7 @@
+{
+  "name": "aliyunTTS",
+  "version": "1.0.0",
+  "description": "阿里云语音合成云函数",
+  "main": "index.js",
+  "dependencies": {}
+}

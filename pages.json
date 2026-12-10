@@ -1,0 +1,223 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^aim-line-chart$": "@/components/aim-line-chart/aim-line-chart.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "AIM",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/pair-device/pair-device",
+      "style": {
+        "navigationBarTitleText": "配对设备",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/about/about",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": {
+        "navigationBarTitleText": "通用设置"
+      }
+    },
+    {
+      "path": "pages/admin/admin",
+      "style": {
+        "navigationBarTitleText": "管理"
+      }
+    },
+    {
+      "path": "pages/error/error",
+      "style": {
+        "navigationBarTitleText": "错误页"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "packageHealth",
+      "pages": [
+        {
+          "path": "pages/heartrate/heartrate",
+          "style": {
+            "navigationBarTitleText": "心率",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/spo2/spo2",
+          "style": {
+            "navigationBarTitleText": "血氧饱和度"
+          }
+        },
+        {
+          "path": "pages/ecg/ecg",
+          "style": {
+            "navigationBarTitleText": "心电"
+          }
+        },
+        {
+          "path": "pages/steps/steps",
+          "style": {
+            "navigationBarTitleText": "步数·卡路里",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/sleep/sleep",
+          "style": {
+            "navigationBarTitleText": "睡眠",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/health/health",
+          "style": {
+            "navigationBarTitleText": "健康"
+          }
+        },
+        {
+          "path": "pages/hrv/hrv",
+          "style": {
+            "navigationBarTitleText": "心率变异性",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/temperature/temperature",
+          "style": {
+            "navigationBarTitleText": "体温",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/ppi/ppi",
+          "style": {
+            "navigationBarTitleText": " 脉搏",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/prescription/prescription",
+          "style": {
+            "navigationBarTitleText": "运动处方",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/measure-detail/measure-detail",
+          "style": {
+            "navigationBarTitleText": "手动测量"
+          }
+        }
+      ]
+    },
+    {
+      "root": "packageSport",
+      "pages": [
+        {
+          "path": "pages/sport/sport",
+          "style": {
+            "navigationBarTitleText": "运动",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/sport-settings/sport-settings",
+          "style": {
+            "navigationBarTitleText": "运动设置",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/sport-history/sport-history",
+          "style": {
+            "navigationBarTitleText": "所有运动",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/sport-more/sport-more",
+          "style": {
+            "navigationBarTitleText": "更多运动",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/sport-goal/sport-goal",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "path": "pages/sport-vo2max/sport-vo2max",
+          "style": {
+            "navigationBarTitleText": "最大摄氧量",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/mpa-daily/mpa-daily",
+          "style": {
+            "navigationBarTitleText": "每日体力活动量",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "pages/mpa-weekly/mpa-weekly",
+          "style": {
+            "navigationBarTitleText": "每周体力活动量",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "packageSystem",
+      "pages": [
+        {
+          "path": "pages/ota/ota",
+          "style": {
+            "navigationBarTitleText": "固件"
+          }
+        },
+        {
+          "path": "pages/alarm/alarm",
+          "style": {
+            "navigationBarTitleText": "闹钟"
+          }
+        }
+      ]
+    }
+  ],
+  "lazyCodeLoading": "requiredComponents",
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "AIM",
+    "navigationBarBackgroundColor": "#0b0f1a",
+    "backgroundColor": "#0b0f1a"
+  },
+  "networkTimeout": {
+    "uploadFile": 60000
+  }
+}

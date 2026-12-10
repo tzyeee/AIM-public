@@ -1,0 +1,15 @@
+{
+  "name": "hrRaw54Sync",
+  "version": "1.0.0",
+  "description": "0x54 详细心率原始包写入",
+  "main": "index.js",
+  "cloudfunction-config": {
+    "concurrency": 1,
+    "memorySize": 256,
+    "timeout": 30
+  },
+  "dependencies": {
+    "aim-owner-labels": "file:../common/aim-owner-labels",
+    "aim-account-auth": "file:../common/aim-account-auth"
+  }
+}

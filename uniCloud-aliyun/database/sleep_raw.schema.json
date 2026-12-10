@@ -1,0 +1,108 @@
+{
+  "bsonType": "object",
+  "description": "睡眠原始包，真相源",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "sessionId",
+    "source",
+    "startTs"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string"
+    },
+    "profileId": {
+      "bsonType": "string"
+    },
+    "sessionId": {
+      "bsonType": "string"
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "startTs": {
+      "bsonType": "long"
+    },
+    "len": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 120
+    },
+    "arraySleepQuality": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "sleepLevels": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "activityData": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "int"
+      }
+    },
+    "rawHex": {
+      "bsonType": "string"
+    },
+    "rawFrameHex": {
+      "bsonType": "string",
+      "description": "完整130字节返回记录，供核对LEN及睡眠、活动量边界"
+    },
+    "rawStartTs": {
+      "bsonType": "long",
+      "description": "设备原始时间；startTs为向下对齐后的分钟时间"
+    },
+    "protocolCmd": {
+      "bsonType": "string",
+      "description": "0x53为主睡眠数据，0x6B补缺并保存活动量"
+    },
+    "dataId": {
+      "description": "设备包编号，旧版上传可为空"
+    },
+    "receivedAt": {
+      "bsonType": "long"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

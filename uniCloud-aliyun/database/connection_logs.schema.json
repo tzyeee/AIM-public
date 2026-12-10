@@ -1,0 +1,16 @@
+{
+  "bsonType": "object",
+  "description": "手环连接日志（记录手机型号）",
+  "required": ["userId", "firmwareMac", "connectedAt"],
+  "permission": { "read": false, "create": false, "update": false, "delete": false, "count": false },
+  "properties": {
+    "_id": { "description": "ID" },
+    "userId": { "bsonType": "string", "title": "账号ID" },
+    "firmwareMac": { "bsonType": "string", "title": "手环固件MAC" },
+    "profileId": { "bsonType": "string", "title": "连接时的佩戴者档案ID" },
+    "deviceModel": { "bsonType": "string", "title": "手机型号" },
+    "platform": { "bsonType": "string", "title": "平台" },
+    "connectedAt": { "bsonType": "timestamp", "title": "连接时间" },
+    "disconnectedAt": { "bsonType": "timestamp", "title": "断开时间" }
+  }
+}

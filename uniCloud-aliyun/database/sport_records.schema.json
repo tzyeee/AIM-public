@@ -1,0 +1,142 @@
+{
+  "bsonType": "object",
+  "description": "运动记录",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "sessionId"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "title": "手环物理MAC"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "title": "佩戴者档案ID"
+    },
+    "sessionId": {
+      "bsonType": "string"
+    },
+    "localSessionId": {
+      "bsonType": "string"
+    },
+    "sport": {
+      "bsonType": "string"
+    },
+    "sportCode": {
+      "bsonType": "int"
+    },
+    "mode": {
+      "bsonType": "string"
+    },
+    "duration": {
+      "bsonType": "int"
+    },
+    "steps": {
+      "bsonType": "int"
+    },
+    "distance": {
+      "bsonType": "double"
+    },
+    "calories": {
+      "bsonType": "double"
+    },
+    "speed": {
+      "bsonType": "double"
+    },
+    "mets": {
+      "bsonType": "double"
+    },
+    "hrAvg": {
+      "bsonType": "int"
+    },
+    "hrMax": {
+      "bsonType": "int"
+    },
+    "hrMin": {
+      "bsonType": "int"
+    },
+    "startAt": {
+      "bsonType": "long"
+    },
+    "endAt": {
+      "bsonType": "long"
+    },
+    "endReason": {
+      "bsonType": [
+        "int",
+        "null"
+      ]
+    },
+    "status": {
+      "bsonType": "string"
+    },
+    "autoEnded": {
+      "bsonType": "bool"
+    },
+    "isSportMode": {
+      "bsonType": "bool"
+    },
+    "gapCount": {
+      "bsonType": "int"
+    },
+    "timezoneOffset": {
+      "bsonType": "int"
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "recordTs": {
+      "bsonType": "long"
+    },
+    "dataId1": {
+      "bsonType": "int"
+    },
+    "dataId2": {
+      "bsonType": "int"
+    },
+    "speedMin": {
+      "bsonType": "int"
+    },
+    "speedSec": {
+      "bsonType": "int"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

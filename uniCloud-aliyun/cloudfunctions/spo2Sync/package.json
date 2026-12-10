@@ -1,0 +1,9 @@
+{
+  "name": "spo2Sync",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "aim-account-auth": "file:../common/aim-account-auth",
+    "aim-owner-labels": "file:../common/aim-owner-labels"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bsonType": "object",
+  "description": "佩戴者档案",
+  "required": ["userId"],
+  "permission": { "read": false, "create": false, "update": false, "delete": false, "count": false },
+  "properties": {
+    "_id": { "description": "档案ID" },
+    "userId": { "bsonType": "string", "title": "归属账号ID" },
+    "firmwareMac": { "bsonType": "string", "title": "绑定的手环固件MAC" },
+    "name": { "bsonType": "string", "title": "佩戴者姓名/昵称" },
+    "birthDate": { "bsonType": "string", "title": "出生日期 YYYY-MM-DD" },
+    "gender": { "bsonType": "string", "title": "性别" },
+    "height": { "bsonType": "int", "title": "身高 cm" },
+    "weight": { "bsonType": "double", "title": "体重 kg" },
+    "restingHr": { "bsonType": "int", "title": "静息心率（自动计算）" },
+    "restingHrUpdatedAt": { "bsonType": "timestamp", "title": "静息心率最近更新时间" },
+    "restingHrWeekKey": { "bsonType": "string", "title": "静息心率最近更新周（ISO 周）" },
+    "hrRest": { "bsonType": ["number", "null"], "title": "手填静息心率 bpm（选填）" },
+    "vo2max": { "bsonType": ["number", "null"], "title": "手填最大摄氧量 mL/kg/min（选填）" },
+    "isActive": { "bsonType": "bool", "title": "是否当前激活" },
+    "isDeleted": { "bsonType": "bool", "title": "是否已删除（软删除）" },
+    "createdAt": { "bsonType": "timestamp", "title": "创建时间" },
+    "updatedAt": { "bsonType": "timestamp", "title": "更新时间" }
+  }
+}

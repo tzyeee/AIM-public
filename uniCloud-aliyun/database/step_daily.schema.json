@@ -1,0 +1,109 @@
+{
+  "bsonType": "object",
+  "description": "每日步数汇总",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "dateKey"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string",
+      "title": "手环物理MAC"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "title": "佩戴者档案ID"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "totalSteps": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "totalDistanceKm": {
+      "bsonType": "double",
+      "minimum": 0
+    },
+    "totalCaloriesKcal": {
+      "bsonType": "double",
+      "minimum": 0
+    },
+    "exerciseSec": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "exerciseMinutes": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "goal": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "activeMinutes": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "firstActiveTs": {
+      "bsonType": "long",
+      "minimum": 0
+    },
+    "lastActiveTs": {
+      "bsonType": "long",
+      "minimum": 0
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "deviceDateHex": {
+      "bsonType": "string",
+      "description": "0x51 原始 BCD 年月日，与 dateKey 按 UTC+8 校对"
+    },
+    "decoderVersion": {
+      "bsonType": "string"
+    },
+    "receivedAt": {
+      "bsonType": "long",
+      "description": "云端收到原始步数记录的时间，不替代测量日期"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}

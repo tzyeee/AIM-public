@@ -1,0 +1,7 @@
+{
+  "name": "deviceBind",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {},
+  "cloudfunction-config": { "timeout": 60 }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "sleepSync",
+  "version": "1.0.0",
+  "description": "睡眠历史同步",
+  "main": "index.js",
+  "cloudfunction-config": {
+    "concurrency": 1,
+    "memorySize": 256,
+    "timeout": 60
+  },
+  "dependencies": {
+    "aim-owner-labels": "file:../common/aim-owner-labels",
+    "aim-account-auth": "file:../common/aim-account-auth"
+  }
+}

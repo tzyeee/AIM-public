@@ -1,0 +1,112 @@
+{
+  "bsonType": "object",
+  "description": "最大摄氧量测试结果",
+  "required": [
+    "userId",
+    "firmwareMac",
+    "profileId",
+    "testId",
+    "vo2max"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false,
+    "count": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "userId": {
+      "bsonType": "string"
+    },
+    "firmwareMac": {
+      "bsonType": "string"
+    },
+    "profileId": {
+      "bsonType": "string"
+    },
+    "profile": {
+      "bsonType": "object",
+      "properties": {
+        "sex": {
+          "bsonType": "int"
+        },
+        "age": {
+          "bsonType": "int"
+        },
+        "height": {
+          "bsonType": "double"
+        },
+        "weight": {
+          "bsonType": "double"
+        }
+      }
+    },
+    "testId": {
+      "bsonType": "string"
+    },
+    "testName": {
+      "bsonType": "string"
+    },
+    "testFormula": {
+      "bsonType": "string"
+    },
+    "measurements": {
+      "bsonType": "object"
+    },
+    "liveData": {
+      "bsonType": "object"
+    },
+    "metParams": {
+      "bsonType": "object",
+      "description": "明确保存结果时冻结的 MET 参数：age、hrRest、vo2max、HRmax、HR_VT1、HR_VT2；不从未保存输入回填"
+    },
+    "vo2max": {
+      "bsonType": "double"
+    },
+    "vo2Source": {
+      "bsonType": "string",
+      "enum": [
+        "test",
+        "manual",
+        "profile",
+        ""
+      ]
+    },
+    "adviceLevel": {
+      "bsonType": "string"
+    },
+    "ts": {
+      "bsonType": "long"
+    },
+    "dateKey": {
+      "bsonType": "string"
+    },
+    "savedAt": {
+      "bsonType": "long",
+      "description": "结果明确保存成功的服务端时间"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "accountUsername": {
+      "bsonType": "string",
+      "description": "账号用户名快照；归属仍按 userId 判断"
+    },
+    "accountNickname": {
+      "bsonType": "string",
+      "description": "账号昵称快照；不作为归属或去重键"
+    },
+    "wearerName": {
+      "bsonType": "string",
+      "description": "佩戴者姓名快照；归属仍按 profileId 判断"
+    },
+    "ownerLabelVersion": {
+      "bsonType": "int",
+      "description": "可读归属标签版本"
+    }
+  }
+}
